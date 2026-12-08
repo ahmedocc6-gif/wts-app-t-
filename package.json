@@ -1,0 +1,12 @@
+{
+  "name": "wts-app-t-socket",
+  "version": "1.0.0",
+  "description": "WebSocket relay server for WTS APP T",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
